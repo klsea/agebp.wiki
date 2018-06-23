@@ -13,5 +13,7 @@ Welcome to the agebp wiki!
 
 5. Analyze linear and quadratic fits (**ageBPanalysis.R**) and create tables for paper.
 
-6. Exploratory analyses between BPND,  affect, and cognition (**ageBPavineuro.R**).
+6. Create shiny app (**server.R** and **ui.R**)
+
+7. Exploratory analyses between BPND,  affect, and cognition (**ageBPavineuro.R**).
 

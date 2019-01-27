@@ -11,7 +11,7 @@ Welcome to the agebp wiki!
 
 4. Examine average BPND by Study and ROI (**ageBPdescriptive.R**) to create Table 2.
 
-5. Analyze linear and quadratic fits (**ageBPanalysis.R**) and create other tables for paper.
+5. Analyze linear and quadratic fits (**ageBPanalysis.R**) and create Tables 3-8.
 
 6. Create shiny app (**server.R** and **ui.R**)
 

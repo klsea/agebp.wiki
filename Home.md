@@ -17,7 +17,10 @@ Welcome to the agebp wiki!
 
 7. Exploratory analyses between BPND, affect, and cognition (**ageBPavineuro.R**). **This analysis removed during revision.**
 
-8. Illustrate linear and quadratic effects of age on select regions (**??**) to create Figure 1.
+8. Illustrate linear and quadratic effects of age on select regions (**ageBPgraph.R**) to create Figure 1.
 
-8. Calculate percent difference per decade in BPND by ROI (**ageBPpercDiffDecade.R**) to create Figure 2.
+9. Calculate percent difference per decade in BPND by ROI (**ageBPpercDiffDecade.R**) to create Figure 2.
+
+10. Compare age effects controlling for study and not controlling for study (**ageBPstudycompare.R**) to address reviewer comments.
+
 
